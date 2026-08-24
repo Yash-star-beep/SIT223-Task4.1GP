@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIT223 / SIT753 Sprint 1 Dashboard</title>
+    <link rel="stylesheet" href="main.css">
+
+    <!-- =========================================================================
+         US3 (Cybersecurity Hardening) | Assignee: Unique (Unique2B2) | 4 Points
+         Task 1: Content Security Policy (CSP) implementation to block unauthorized 
+                 script execution and prevent XSS attacks.
+         ========================================================================= -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:;">
+</head>
+<body>
+
+    <!-- =========================================================================
+         US1 (Branding & Header) | Assignee: Yash (Yash-star-beep) | 4 Points
+         Task 1: Create HTML <header> structure.
+         Task 2: Add Deakin logo and navigation links.
+         ========================================================================= -->
+    <header>
+        <div class="logo-container">
+            <img src="https://www.deakin.edu.au/__data/assets/image/0004/2328700/deakin-logo.png" alt="Deakin University Logo">
+            <h2>SIT223 / SIT753 Portal</h2>
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#units">Units</a>
+            <a href="#resources">Resources</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <h1>Sprint 1 - Web Development & Security Overview</h1>
+        <p>Welcome to the SIT223 unit management portal created during Sprint 1 planning.</p>
+
+        <!-- =========================================================================
+             US2 (Unit Information) | Assignee: Arnav (Arnx-05) | 4 Points
+             Task 1: Construct HTML <table>.
+             Task 2: Populate SIT223/SIT753 rows.
+             Task 3: Add external resource hyperlinks.
+             ========================================================================= -->
+        <h3>Unit Details & Information Table</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Unit Code</th>
+                    <th>Unit Title</th>
+                    <th>Trimester</th>
+                    <th>Official Unit Resource</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>SIT223</td>
+                    <td>Software Requirements and Design</td>
+                    <td>Trimester 2</td>
+                    <!-- US3 Task 2 (Unique): Append rel="noopener noreferrer" for tabnabbing security -->
+                    <td><a href="https://www.deakin.edu.au/courses/unit?unit=SIT223" class="unit-link" target="_blank" rel="noopener noreferrer">View SIT223 Guide</a></td>
+                </tr>
+                <tr>
+                    <td>SIT753</td>
+                    <td>Professional Practice in IT</td>
+                    <td>Trimester 2</td>
+                    <!-- US3 Task 2 (Unique): Append rel="noopener noreferrer" for tabnabbing security -->
+                    <td><a href="https://www.deakin.edu.au/courses/unit?unit=SIT753" class="unit-link" target="_blank" rel="noopener noreferrer">View SIT753 Guide</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Deakin University - Developed by Yash, Arnav, and Unique</p>
+    </footer>
+
+</body>
+</html>

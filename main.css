@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* ===========================================================================
+   US1 (Branding & Header) | Assignee: Yash (Yash-star-beep) | 4 Points
+   Task 3: Apply blue brand CSS styles.
+   =========================================================================== */
+header {
+    background-color: #002b49; /* Deakin Blue */
+    color: #ffffff;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+header img {
+    height: 45px;
+    border-radius: 4px;
+}
+
+header nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+header nav a:hover {
+    color: #00a3e0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* ===========================================================================
+   US2 (Unit Information) | Assignee: Arnav (Arnx-05) | 4 Points
+   - Styling for structured unit details table and links
+   =========================================================================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid #dddddd;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #002b49;
+    color: white;
+}
+
+tr:nth-child(odd) {
+    background-color: #f9f9f9;
+}
+
+a.unit-link {
+    color: #0066cc;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a.unit-link:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    font-size: 0.9rem;
+    color: #666;
+}
